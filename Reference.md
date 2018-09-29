@@ -1,5 +1,5 @@
+<h4>Current: v0.0.3pa</h4>
 <h2>Solomon.js api</h2>
-[Home](home)
 
 ***Functions as of v0.0.3***
 * $g - Calls generate. USE: `$g(target, typeOf, value, id, class, alt)`
