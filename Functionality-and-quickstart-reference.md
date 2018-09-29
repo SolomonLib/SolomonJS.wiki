@@ -17,7 +17,7 @@
 * $nav - calls g to generate a semantic nav. `$nav(t,cn,id)` 
 * $na - calls g to generate an anchor tag. Mostly used for readability in navs. `$na(t,c,ln,cn,id)`
 * $a - calls g to generate an anchor tag. `$a(t,c,ln,cn,id)`
-* $header - generates a default header template. `$header()`
+* $header - generates a default header template. `$header()` [see bulk generators page of the wiki]
 * $foot - generates a simple configurable footer. `$foot(c,nav,pos)` [see bulk generators page of the wiki]
 
 
@@ -59,12 +59,3 @@ onclick(oc): What will occur when the button is clicked.
 ***Coming soon***
 *  Semantics. - Specific generators for semantic html tags.
 *  Streamlined dom manipulation based a11y generation.
-
-***Generic functionality***
-
-Some generic functionality comes with SolomonJS for the purpose of increasing readability. Below is a list of generics.
-
-* gen(input) - simply generates a new dom node based on input.
-* pullID(id) - select and returns the selected dom node by id.
-* pullCN(cn) - selects and returns the selected dom node(s) by class.
-* "body" - a generic variable that selects the root of the page (See quick start for more.)
