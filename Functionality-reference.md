@@ -1,4 +1,4 @@
-<h4>Current: 0.0.5pa fix1</h4>
+<h4>Current: a1.1.0</h4>
 <h1>Solomon.js api</h1>
 
 ***QUICK START(local)***
@@ -7,7 +7,7 @@
 3. Add `id="root"` to your <body> tag. (Important for core functionality)(This can then be called as `body` whenever needed)
 4. Done! Happy coding.
 
-***Functions as of v0.0.5***
+***Functions as of a1.1.0***
 * $g - Calls generate. USE: `$g(target, typeOf, value, id, class, alt)`
 * $img - calls g to generate an img quickly. `$img(t,s,a,cn,id)`
 * $p - calls g to generate a p tag quickly. `$p(t,c,cn,id)`
