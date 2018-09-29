@@ -18,6 +18,7 @@
 * $a - calls g to generate an anchor tag. `$a(t,c,ln,cn,id)`
 * $header - generates a default header template. `$header()` [see bulk generators page of the wiki]
 * $foot - generates a simple configurable footer. `$foot(c,nav,pos)` [see bulk generators page of the wiki]
+* $b - calls g to generate a button. `$nav(t,c,oc,cn,id)` [onclick should be a function]
 
 
 ***Anchor logic (A, NA)***
