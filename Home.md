@@ -1,5 +1,7 @@
 # SolomonJS wiki
 ## Home
+##### Current version: a1.0.1
+
 
 #### References
 * [Functions and quickstart](https://github.com/DavidMcKissick/SolomonJS/wiki/Functionality-and-quickstart-reference)
