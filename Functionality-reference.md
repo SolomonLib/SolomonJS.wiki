@@ -1,4 +1,4 @@
-<h4>Current: 0.0.5pa</h4>
+<h4>Current: 0.0.5pa fix1</h4>
 <h1>Solomon.js api</h1>
 
 ***QUICK START(local)***
