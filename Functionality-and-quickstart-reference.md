@@ -65,3 +65,8 @@ onclick(oc): What will occur when the button is clicked.
 ***Coming soon***
 *  Semantics. - Specific generators for semantic html tags.
 *  Streamlined dom manipulation based a11y generation.
+
+
+***Further reading***
+* [Generics](https://github.com/DavidMcKissick/SolomonJS/wiki/Generics) - Simple generic functionality primarily used internally.
+* [Bulk generators](https://github.com/DavidMcKissick/SolomonJS/wiki/Bulk-generators) - Generation of large element blocks.
