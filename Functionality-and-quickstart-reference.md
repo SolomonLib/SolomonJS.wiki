@@ -8,18 +8,24 @@
 
 ***Functions***
 * $g - Calls generate. USE: `$g(target, typeOf, value, id, class, alt)`
-* $img - calls g to generate an img quickly. `$img(t,s,a,cn,id)`
-* $p - calls g to generate a p tag quickly. `$p(t,c,cn,id)`
-* $h - calls g to generate a heading. `$h(n,t,c,cn,id)`
-* $d - calls g to generate a div. `$d(t,cn,id)`
-* $hr - calls g to generate a horizontal rule. `$hr(t,cn,id)`
-* $nav - calls g to generate a semantic nav. `$nav(t,cn,id)` 
-* $na - calls g to generate an anchor tag. Mostly used for readability in navs. `$na(t,c,ln,cn,id)`
-* $a - calls g to generate an anchor tag. `$a(t,c,ln,cn,id)`
+* $img - Calls g to generate an img quickly. `$img(t,s,a,cn,id)`
+* $p - Calls g to generate a p tag quickly. `$p(t,c,cn,id)`
+* $h - Calls g to generate a heading. `$h(n,t,c,cn,id)`
+* $d - Calls g to generate a div. `$d(t,cn,id)`
+* $hr - Calls g to generate a horizontal rule. `$hr(t,cn,id)`
+* $nav - Calls g to generate a semantic nav. `$nav(t,cn,id)` 
+* $na - Calls g to generate an anchor tag. Mostly used for readability in navs. `$na(t,c,ln,cn,id)`
+* $a - Calls g to generate an anchor tag. `$a(t,c,ln,cn,id)`
 * $header - generates a default header template. `$header()` [see bulk generators page of the wiki]
 * $foot - generates a simple configurable footer. `$foot(c,nav,pos)` [see bulk generators page of the wiki]
-* $b - calls g to generate a button. `$nav(t,c,oc,cn,id)` [onclick should be a function]
-
+* $b - Calls g to generate a button. `$nav(t,c,oc,cn,id)` [onclick should be a function]
+* $sel - Calls g to generate a select tag. `$sel(t,cn,id)`
+* $opt - Calls g to generate an option tag. `$opt(t,c,cn,id)`
+* $l - Calls g to generate a list based on the type param. `$l(type,t,c,cn,id)` [type should be in quotes. E.G. "ul"]
+* $li - Calls g to generate a list item. `$li(t,c,cn,id)`
+* $script - Calls g to generate an html script tag. `$script(t,c,cn,id,src)` [src will set the src="<target>" in the tag, content(c) is for inline scripting]
+* $form - Calls g to generate a form. `$(t,cn,id,action,method,name)` [[See here for attributes](https://www.w3schools.com/TAGs/tag_form.asp)]
+* $input - Calls g to generate an input. `$(t,c,cn,id,type,name)` [[See here for types](https://www.w3schools.com/TAGs/tag_input.asp)]
 
 ***Anchor logic (A, NA)***
 
