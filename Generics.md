@@ -9,4 +9,6 @@ A Solomon generic is anything added by SolomonJS that does not use the standard 
 <li> <code>pullID(id)</code> - Grabs a node based on the provided id. </li>
 <li> <code>pullCN(class)</code> - Grabs nodes based on the provided class. </li>
 <li> <code>body</code> - A generic variable that grabs the body of the document. </li>
+<li> <code>val(id, input_value)</code> - Returns the value of [id] if no input_value is provided, changes the value of element [id] to input_value otherwise. </li>
+
 </ul>
