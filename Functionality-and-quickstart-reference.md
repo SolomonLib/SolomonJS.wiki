@@ -65,6 +65,7 @@ onclick(oc): What will occur when the button is clicked.
 
 
 ***The router***
+
 The router is a a feature added in a2.0.0 allowing you to create single-page web-apps without the need for complex tech or heavy libraries. See [the wiki router page](https://github.com/JessiMcKissick/SolomonJS/wiki/Router) for more information and use.
 
 ***Coming soon***
