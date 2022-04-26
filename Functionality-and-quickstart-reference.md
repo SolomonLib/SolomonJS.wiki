@@ -26,6 +26,8 @@
 * $script - Calls g to generate an html script tag. `$script(t,c,cn,id,src)` [src will set the src="<target>" in the tag, content(c) is for inline scripting]
 * $form - Calls g to generate a form. `$(t,cn,id,action,method,name)` [[See here for attributes](https://www.w3schools.com/TAGs/tag_form.asp)]
 * $input - Calls g to generate an input. `$(t,c,cn,id,type,name)` [[See here for types](https://www.w3schools.com/TAGs/tag_input.asp)]
+* $area - Generates a label then calls g to generate a textarea. `$(t,c,cn,id,label)`
+
 
 ***Anchor logic (A, NA)***
 
@@ -61,6 +63,9 @@ number(n): A number or in the case of $h, the heading number. (EG $h(2) is an h2
 
 onclick(oc): What will occur when the button is clicked.
 
+
+***The router***
+The router is a a feature added in a2.0.0 allowing you to create single-page web-apps without the need for complex tech or heavy libraries. See [the wiki router page](https://github.com/JessiMcKissick/SolomonJS/wiki/Router) for more information and use.
 
 ***Coming soon***
 *  Semantics. - Specific generators for semantic html tags.
