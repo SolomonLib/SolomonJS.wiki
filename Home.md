@@ -1,6 +1,6 @@
 # SolomonJS wiki
 ## Home
-##### Current version: a2.0.0
+##### Current version: a2.0.1
 
 
 #### References
