@@ -7,26 +7,25 @@
 4. Done! Happy coding.
 
 ***Functions***
-* $g - Calls generate. USE: `$g(target, typeOf, value, id, class, alt)`
-* $img - Calls g to generate an img quickly. `$img(t,s,a,cn,id)`
-* $p - Calls g to generate a p tag quickly. `$p(t,c,cn,id)`
-* $h - Calls g to generate a heading. `$h(n,t,c,cn,id)`
-* $d - Calls g to generate a div. `$d(t,cn,id)`
-* $hr - Calls g to generate a horizontal rule. `$hr(t,cn,id)`
-* $nav - Calls g to generate a semantic nav. `$nav(t,cn,id)` 
-* $na - Calls g to generate an anchor tag. Mostly used for readability in navs. `$na(t,c,ln,cn,id)`
-* $a - Calls g to generate an anchor tag. `$a(t,c,ln,cn,id)`
+* $img - Calls g to generate an img quickly. `$img(t,s,identity,alt,identity2)`
+* $p - Calls g to generate a p tag quickly. `$p(t,c,identity,identity2)`
+* $h - Calls g to generate a heading. `$h(n,t,c,identity,identity2)`
+* $d - Calls g to generate a div. `$d(t,identity,identity2)`
+* $hr - Calls g to generate a horizontal rule. `$hr(t,identity,identity2)`
+* $nav - Calls g to generate a semantic nav. `$nav(t,identity,identity2)` 
+* $na - Calls g to generate an anchor tag. Mostly used for readability in navs. `$na(t,c,ln,identity,identity2)`
+* $a - Calls g to generate an anchor tag. `$a(t,c,ln,identity,identity2)`
 * $header - generates a default header template. `$header()` [see bulk generators page of the wiki]
 * $foot - generates a simple configurable footer. `$foot(c,nav,pos)` [see bulk generators page of the wiki]
-* $b - Calls g to generate a button. `$nav(t,c,oc,cn,id)` [onclick should be a function]
-* $sel - Calls g to generate a select tag. `$sel(t,cn,id)`
-* $opt - Calls g to generate an option tag. `$opt(t,c,cn,id)`
-* $l - Calls g to generate a list based on the type param. `$l(type,t,c,cn,id)` [type should be in quotes. E.G. "ul"]
-* $li - Calls g to generate a list item. `$li(t,c,cn,id)`
-* $script - Calls g to generate an html script tag. `$script(t,c,cn,id,src)` [src will set the src="<target>" in the tag, content(c) is for inline scripting]
-* $form - Calls g to generate a form. `$(t,cn,id,action,method,name)` [[See here for attributes](https://www.w3schools.com/TAGs/tag_form.asp)]
-* $input - Calls g to generate an input. `$(t,c,cn,id,type,name)` [[See here for types](https://www.w3schools.com/TAGs/tag_input.asp)]
-* $area - Generates a label then calls g to generate a textarea. `$(t,c,cn,id,label)`
+* $b - Calls g to generate a button. `$nav(t,c,oc,identity,identity2)` [onclick should be a function]
+* $sel - Calls g to generate a select tag. `$sel(t,identity,identity2)`
+* $opt - Calls g to generate an option tag. `$opt(t,c,identity,identity2)`
+* $l - Calls g to generate a list based on the type param. `$l(type,t,c,identity,identity2)` [type should be in quotes. E.G. "ul"]
+* $li - Calls g to generate a list item. `$li(t,c,identity,identity2)`
+* $script - Calls g to generate an html script tag. `$script(t,c,identity,identity2,src)` [src will set the src="<target>" in the tag, content(c) is for inline scripting]
+* $form - Calls g to generate a form. `$(t,identity,identity2,action,method,name)` [[See here for attributes](https://www.w3schools.com/TAGs/tag_form.asp)]
+* $input - Calls g to generate an input. `$(t,c,identity,identity2,type,name)` [[See here for types](https://www.w3schools.com/TAGs/tag_input.asp)]
+* $area - Generates a label then calls g to generate a textarea. `$(t,c,identity,identity2,label)`
 
 
 ***Anchor logic (A, NA)***
@@ -51,9 +50,7 @@ typeOf: The type of event or element
 
 value: The value
 
-id: The id attached to an element
-
-class(cn): The class of the element
+identity/identity2: Class or ID of an element. Identities can be either id or class, denoted by # for id and . for class, similar to css.
 
 alt(a): Either alt text or hrefs depending on type.
 
